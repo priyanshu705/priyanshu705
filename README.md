@@ -14,4 +14,4 @@ QA engineer working with manual testing, test automation and API testing.
 
 I am looking for QA Engineer, SDET and Software Test Engineer roles, remote or anywhere in India.
 
-[LinkedIn](https://www.linkedin.com/in/priyanshu-31a29418b)
+[LinkedIn](https://www.linkedin.com/in/priyanshu705)
