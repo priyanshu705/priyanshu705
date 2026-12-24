@@ -2,7 +2,7 @@
 
 QA engineer working with manual testing, test automation and API testing.
 
-- **Experience:** 9-month software testing internship at SavvyIndians: 80+ test cases, 25+ defects tracked in Jira
+- **Experience:** 6-month software testing internship at SavvyIndians: 80+ test cases, 25+ defects tracked in Jira
 - **Automation:** Selenium WebDriver, Python, PyTest, Page Object Model, data-driven testing
 - **API and database:** Postman, MySQL
 - **Tools:** Jira, Jenkins, Git, GitHub
