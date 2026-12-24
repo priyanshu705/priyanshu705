@@ -1,6 +1,6 @@
 # Hi, I'm Priyanshu
 
-QA engineer working with manual testing, test automation and API testing.
+QA automation tester (fresher) working with manual testing, test automation and API testing.
 
 - **Experience:** 6-month software testing internship at SavvyIndians: 80+ test cases, 25+ defects tracked in Jira
 - **Automation:** Selenium WebDriver, Python, PyTest, Page Object Model, data-driven testing
